@@ -1,0 +1,10 @@
+VITE_FIREBASE_API_KEY=AIzaSyDzHstSAvPvo8KsFr4SAPz_12fxiRYADK4
+VITE_FIREBASE_AUTH_DOMAIN=explorai-b2965.firebaseapp.com
+VITE_FIREBASE_PROJECT_ID=explorai-b2965
+VITE_FIREBASE_STORAGE_BUCKET=explorai-b2965.firebasestorage.com
+VITE_FIREBASE_MESSAGING_SENDER_ID=290382081257
+VITE_FIREBASE_APP_ID=1:290382081257:web:ac3da1dd8db1d9092e5478
+
+# OSRM backend base URL (default uses public demo server). For production host your own OSRM.
+# e.g. https://router.project-osrm.org or https://your-osrm-host
+VITE_OSRM_URL=https://router.project-osrm.org
